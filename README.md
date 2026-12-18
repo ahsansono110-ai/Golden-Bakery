@@ -13,3 +13,9 @@ with new treats
 How to Open this Counter Game
 First you click on the Link that i will provide. When you click on the link then you redirect to the GitHub in Browser.
 In the Repository there is all Project details of Golden Crust Bakery.
+
+## Golden-Crust-Bakery
+
+[Browse the play link](https://play.unity.com/api/v1/games/game/19a0c15a-66bd-4909-8a9a-ab70a47a50c4/build/latest/frame/)
+ 
+ When you click on Link you Redirect to play page of web browser.
