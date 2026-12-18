@@ -23,3 +23,8 @@ In the Repository there is all Project details of Golden Crust Bakery.
 
 # Assets
 [Click here to see assets](Assets/)
+
+
+
+# Unity Package of Golden Crust Bakery
+[Package of Game](Assets/GoldenCrust.unitypackage)
