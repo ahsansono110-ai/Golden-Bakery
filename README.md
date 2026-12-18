@@ -20,3 +20,6 @@ In the Repository there is all Project details of Golden Crust Bakery.
  
  When you click on Link you Redirect to play page of web browser.
  I am using a Unity Version 6000.5.9f1 
+
+# Assets
+[Click here to see assets](Assets/)
