@@ -5,3 +5,4 @@ when these two treats are added to customer order panel its price are add and sh
 with new treats
 How to Open this Counter Game
 First you click on the Link that i will provide. When you click on the link then you redirect to the GitHub in Browser.
+In the Repository there is all Project details of Golden Crust Bakery.
