@@ -16,6 +16,6 @@ In the Repository there is all Project details of Golden Crust Bakery.
 
 ## Golden-Crust-Bakery
 
-[Browse the play link](https://play.unity.com/api/v1/games/game/19a0c15a-66bd-4909-8a9a-ab70a47a50c4/build/latest/frame/)
+[Click here to Review game](https://play.unity.com/api/v1/games/game/19a0c15a-66bd-4909-8a9a-ab70a47a50c4/build/latest/frame/)
  
  When you click on Link you Redirect to play page of web browser.
