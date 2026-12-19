@@ -45,7 +45,4 @@ In lose screen there is your total order text and **You Lose!** text appears if 
 
 [Review the assets](Assets)
 
-[Review the Scenes](Assets/Scenes)
-
-
 Click on this link if this link does not work properly then you install my package of second task you install and import in unity version 6000.5.9f1.
