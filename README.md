@@ -43,7 +43,7 @@ In lose screen there is your total order text and **You Lose!** text appears if 
 
 ## Assets of Second task
 
-[Review the assets](Assets/Scripts)
+[Review the assets](Assets)
 
 [Review the Scenes](Assets/Scenes)
 
