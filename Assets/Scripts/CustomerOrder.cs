@@ -34,7 +34,6 @@ public class CustomerOrder : MonoBehaviour
         OrderText.fontStyle=FontStyles.Bold;
         TreatText1.color= Color.yellow;
         TreatText1.fontStyle=FontStyles.Bold;
-        OrderText.text=orders[Random.Range(0,orders.Length)].ToString();
         RunningTotalText.text="Total: "+ "$"+ 0;
         TotalOrder.text="Order: "+0;
         YourOrderText.text="Your Total Order: "+ 0;

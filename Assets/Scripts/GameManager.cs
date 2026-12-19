@@ -71,7 +71,7 @@ public class GameManager : MonoBehaviour
            
             Time.timeScale=1f;
         }
-         // CustomerOrder.Instance.OrderText.text= CustomerOrder.Instance.orders[Random.Range(0,CustomerOrder.Instance.orders.Length)].ToString();
+         CustomerOrder.Instance.OrderText.text= CustomerOrder.Instance.orders[Random.Range(0,CustomerOrder.Instance.orders.Length)].ToString();
     }
     
 }
