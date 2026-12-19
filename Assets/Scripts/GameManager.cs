@@ -68,8 +68,10 @@ public class GameManager : MonoBehaviour
         if (StartGamePanel.activeSelf==true)
         {
             StartGamePanel.SetActive(false);
+           
             Time.timeScale=1f;
         }
+         // CustomerOrder.Instance.OrderText.text= CustomerOrder.Instance.orders[Random.Range(0,CustomerOrder.Instance.orders.Length)].ToString();
     }
     
 }
