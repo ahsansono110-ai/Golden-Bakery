@@ -40,3 +40,6 @@ In lose screen there is your total order text and **You Lose!** text appears if 
 ## Second Task 
 
 [Click here to review second task](https://play.unity.com/api/v1/games/game/7e76d206-8dc7-4230-af40-01f16485a954/build/latest/frame)
+
+
+Click on this link if this link does not work properly then you install my package of second task you install and import in unity version 6000.5.9f1.
