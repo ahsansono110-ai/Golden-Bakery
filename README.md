@@ -14,9 +14,9 @@ How to Open this Counter Game
 First you click on the Link that i will provide. When you click on the link then you redirect to the GitHub in Browser.
 In the Repository there is all Project details of Golden Crust Bakery.
 
-## Golden-Crust-Bakery
+## Golden-Crust-Bakery First Task 
 
-[Click here to Review game](https://play.unity.com/api/v1/games/game/19a0c15a-66bd-4909-8a9a-ab70a47a50c4/build/latest/frame/)
+[Click here to Review my first task](https://play.unity.com/api/v1/games/game/19a0c15a-66bd-4909-8a9a-ab70a47a50c4/build/latest/frame/)
  
  When you click on Link you Redirect to play page of web browser.
  I am using a Unity Version 6000.5.9f1 
@@ -24,5 +24,16 @@ In the Repository there is all Project details of Golden Crust Bakery.
 # Assets
 [Click here to see assets](Assets/)
 
+Add a start screen with **Play button** when button is press the game will be start.
 
+Now I add the Timer in top left corner and at the bottom side of time text I add the 3 lives when i give the wrong order then live is substract by 1 and when the five order complete the Win Screen Active. 
+
+In win screen your total orders and **You Win!** text are shown and restart button when you click on restart button your game will be restart.
+
+
+When your treats are not match with the customer order then the live reduces when Live is equals to 0 the lose screen appears. 
+
+
+
+In lose screen there is your total order text and **You Lose!** text appears if your 3 orders complete then **your total order: 3** appears. if your 4 orders complete then **your total order: 4** appears. if 1 complete then **your total order: 1** appears. I also add a restart button in lose screen.
 
