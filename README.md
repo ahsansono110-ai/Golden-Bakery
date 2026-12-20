@@ -5,6 +5,7 @@ You check the customer order, if the customer order is Donut and Cake, you will 
 
 
 
+
 when these two treats are added to customer order panel its price are add and show in the bottom running total text. I added a clear when you click on button the next order come
 with new treats
 
@@ -25,8 +26,6 @@ In the Repository there is all Project details of Golden Crust Bakery.
 
 
  **Second Task**
-
-
 
 
 
@@ -52,3 +51,13 @@ In lose screen there is your total order text and **You Lose!** text appears if 
 [Review the assets](Assets)
 
 Click on this link if this link does not work properly then you install my package of second task you install and import in unity version 6000.5.9f1.
+
+## Third Task for Review 
+
+Click here to play Golden Crust Bakery
+[Third task](https://play.unity.com/api/v1/games/game/9c9fce10-76b3-4b6d-84df-3628aa399617/build/latest/frame)
+
+
+## Golden Crust Bakery Game
+
+### ▶ [Watch / Play Golden Crust Bakery](https://play.unity.com/api/v1/games/game/9c9fce10-76b3-4b6d-84df-3628aa399617/build/latest/frame/)
