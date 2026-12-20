@@ -15,7 +15,7 @@ How to Open this Counter Game
 First you click on the Link that i will provide. When you click on the link then you redirect to the GitHub in Browser.
 In the Repository there is all Project details of Golden Crust Bakery.
 
-## Golden-Crust-Bakery First Task 
+## First Task 
 
 ### [Click here to Review my first task](https://play.unity.com/api/v1/games/game/19a0c15a-66bd-4909-8a9a-ab70a47a50c4/build/latest/frame/)
  
@@ -46,7 +46,7 @@ In lose screen there is your total order text and **You Lose!** text appears if 
 
 ### [Click here to review second task](https://play.unity.com/api/v1/games/game/7e76d206-8dc7-4230-af40-01f16485a954/build/latest/frame)
 
-## Assets of Second task
+## Assets
 
 ### [Review the assets](Assets)
 
@@ -56,6 +56,8 @@ Click on this link if this link does not work properly then you install my packa
 
 ## Golden Crust Bakery Gameplay video
 
+
+ Click here to play the video of Gameplay
 ### [ Play Video ](https://github.com/ahsansono110-ai/Golden-Bakery/issues/1)
 
 
