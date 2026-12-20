@@ -44,7 +44,7 @@ In lose screen there is your total order text and **You Lose!** text appears if 
 
 ## Second Task for Review 
 
-[Click here to review second task](https://play.unity.com/api/v1/games/game/7e76d206-8dc7-4230-af40-01f16485a954/build/latest/frame)
+# [Click here to review second task](https://play.unity.com/api/v1/games/game/7e76d206-8dc7-4230-af40-01f16485a954/build/latest/frame)
 
 ## Assets of Second task
 
@@ -54,9 +54,9 @@ Click on this link if this link does not work properly then you install my packa
 
 
 
-## Golden Crust Bakery Game
+## Golden Crust Bakery Gameplay video
 
-### ▶ [ Play Golden Crust Bakery](https://play.unity.com/api/v1/games/game/9c9fce10-76b3-4b6d-84df-3628aa399617/build/latest/frame/)
+### [ Play Video ](https://github.com/ahsansono110-ai/Golden-Bakery/issues/1)
 
 
 
@@ -80,3 +80,7 @@ I also add the time in every order on top left corner when order comes the time 
 2. It is build for WebGL.
 3. Today I make the game some full screen responsive for WebGL.
 4. You can play on any web similar to unity play.
+
+## Golden Crust Bakery Game
+
+### ▶ [ Play Golden Crust Bakery Game](https://play.unity.com/api/v1/games/game/9c9fce10-76b3-4b6d-84df-3628aa399617/build/latest/frame/)
