@@ -116,7 +116,7 @@ I also add the time in every order on top left corner when order comes the time 
 
 
  
- # error console
+ # error console in Browser
 framework.js.br?GoogleAccessId=unity-play-prd-api-sa%40unity-play-web-site-prd.iam.gserviceaccount.com&Expires=1797756012&Signature=lhSMXEwujLeHer05RTe5F8H8wRs8BIx3CfzS6fxR0%2FU3eFV0shR4FAUVB43%2FSdXy%2FbauP9P7T55%2Bf1J1%2FAFcmrUD7hheCctPgVUcI%2FoTn2mMiIX%2BxZPbt%2F9iRqfCC86KoNyhT%2B8qcfZeEf2xt4sfgMWMgm8aAAT5YvI8jJ3ioQoJ5D3TEgjg4Xbn4Si5ld62bbcYkYfjJJIVx6vEsz5I0p26z0P0YfR2X0BCwKzPkr2Lqpa%2BymJ5MxoO62kkJ0021oU2CorsJ8wSRAmFUU59NesD9SFYCN5Jua483FA%2FRUTaTvGX5bWdXLnPjqqL18W6WZgX5CgKJbX%2BYC1iPKFIYQ%3D%3D:2 OPENGL LOG: Creating OpenGL ES 3.0 graphics device ; Context level  <OpenGL ES 3.0> ; Context handle 1
 
 it is just show in browser console for first time then it clear and close the browser console and play the game.
