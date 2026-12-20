@@ -52,12 +52,31 @@ In lose screen there is your total order text and **You Lose!** text appears if 
 
 Click on this link if this link does not work properly then you install my package of second task you install and import in unity version 6000.5.9f1.
 
-## Third Task for Review 
-
-Click here to play Golden Crust Bakery
-[Third task](https://play.unity.com/api/v1/games/game/9c9fce10-76b3-4b6d-84df-3628aa399617/build/latest/frame)
 
 
 ## Golden Crust Bakery Game
 
-### ▶ [Watch / Play Golden Crust Bakery](https://play.unity.com/api/v1/games/game/9c9fce10-76b3-4b6d-84df-3628aa399617/build/latest/frame/)
+### ▶ [ Play Golden Crust Bakery](https://play.unity.com/api/v1/games/game/9c9fce10-76b3-4b6d-84df-3628aa399617/build/latest/frame/)
+
+
+
+## Working of Golden Crust Bakery
+
+There is the interaction of mouse in this golden crust bakery we use mouse to play this game by click on treat.
+Start Game Panel with Start button when you press on play button the game will be start
+Now there is three treats as you can see. When you click on any treat from them the treat goes to customer order panel with treat price.
+When the customer order come after press the play button. You see the two orders or one order come you read the name of orders or treat and click on the similar orders that matches with treats that you have place on counter table. 
+If your click treats are match with the customer order then you clear order and order is increase by 1.
+If customer order not match with your click treats the live decrease by 1.
+
+If you clear the 5 orders then your total order text and win screen are active and you can see this win screen.
+If your treats are not match with the customer order your lives reduces by 1 and when the lives become zero the game over panel with lose Text with your total order appears or active.
+I also add the restart button in game over panel disappear and start game panel appears with play button when you press on button the game will be start.
+
+
+I also add the time in every order on top left corner when order comes the time starts when you clear 1 order time will restart for next order.
+
+1. There is no responsiveness in the game this is the error comes.
+2. It is build for WebGL.
+3. Today I make the game some full screen responsive for WebGL.
+4. You can play on any web similar to unity play.
