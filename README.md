@@ -118,7 +118,7 @@ framework.js.br?GoogleAccessId=unity-play-prd-api-sa%40unity-play-web-site-prd.i
 
 it is just show in browser console for first time then it clear and close the browser console and play the game.
 
-
+Click on link on top right under the about section a link is provide click on it you go to the other README page.
 
 ## Golden Crust Bakery Game
 
