@@ -108,6 +108,7 @@ I also add the time in every order on top left corner when order comes the time 
 6. This error come when we pass the instances from one script to another script we use awake method
 7. If the instance is empty the instance that you give it become else destroy gameobject. 
 8. I solve this error. Some error come through GameObject are not assigned. I also solve this error. 
+9. You review my tasks.
 
 
 ## Golden Crust Bakery Game
