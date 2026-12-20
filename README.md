@@ -25,7 +25,7 @@ In the Repository there is all Project details of Golden Crust Bakery.
 
 
 
-# Second TasK
+# Second Task
 
 
 
@@ -48,7 +48,7 @@ In lose screen there is your total order text and **You Lose!** text appears if 
 
 ## Assets
 
-### [Review the assets](Assets)
+### [Review the assets](https://github.com/ahsansono110-ai/Golden-Bakery/tree/main/Assets)
 
 Click on this link if this link does not work properly then you install my package of second task you install and import in unity version 6000.5.9f1.
 
