@@ -23,10 +23,7 @@ In the Repository there is all Project details of Golden Crust Bakery.
  I am using a Unity Version 6000.5.9f1
 
 
-
-
 # Second Task
-
 
 
 Add a start screen with **Play button** when button is press the game will be start.
