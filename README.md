@@ -104,7 +104,7 @@ I also add the time in every order on top left corner when order comes the time 
 3. FileNotFoundException
 4. PlayerPrefsException on Webbuild
 5. NullRefernceException
-6. 
+
 ## How to Run
 1. First go to the readme file at the bottom section I provide the gameplay link you click on it and play the game and run. If you play on unity Engine then you go there by install the package and import it in the unity version 6000.5.9f1 and test the files.
 2. You run game on Unity Engine by press the play icon on top center there is three small buttons. when you press play icon button on left side.
