@@ -1,4 +1,4 @@
-**Golden-Crust-Bakery**
+### Golden Crust Bakery Project
 This is a simple Bakery Counter where three treats e.g Cake, Donut, Bread etc 
 You check the customer order, if the customer order is Donut and Cake, you will click on the Donut and Cake it will be add to the customer order panel with price. There is the running total 
 
@@ -17,7 +17,7 @@ In the Repository there is all Project details of Golden Crust Bakery.
 
 ## Golden-Crust-Bakery First Task 
 
-[Click here to Review my first task](https://play.unity.com/api/v1/games/game/19a0c15a-66bd-4909-8a9a-ab70a47a50c4/build/latest/frame/)
+# [Click here to Review my first task](https://play.unity.com/api/v1/games/game/19a0c15a-66bd-4909-8a9a-ab70a47a50c4/build/latest/frame/)
  
  When you click on Link you Redirect to play page of web browser.
  I am using a Unity Version 6000.5.9f1
@@ -48,7 +48,7 @@ In lose screen there is your total order text and **You Lose!** text appears if 
 
 ## Assets of Second task
 
-[Review the assets](Assets)
+# [Review the assets](Assets)
 
 Click on this link if this link does not work properly then you install my package of second task you install and import in unity version 6000.5.9f1.
 
@@ -56,7 +56,7 @@ Click on this link if this link does not work properly then you install my packa
 
 ## Golden Crust Bakery Gameplay video
 
-### [ Play Video ](https://github.com/ahsansono110-ai/Golden-Bakery/issues/1)
+# [ Play Video ](https://github.com/ahsansono110-ai/Golden-Bakery/issues/1)
 
 
 
@@ -83,4 +83,4 @@ I also add the time in every order on top left corner when order comes the time 
 
 ## Golden Crust Bakery Game
 
-### ▶ [ Play Golden Crust Bakery Game](https://play.unity.com/api/v1/games/game/9c9fce10-76b3-4b6d-84df-3628aa399617/build/latest/frame/)
+# ▶ [ Play Golden Crust Bakery Game](https://play.unity.com/api/v1/games/game/9c9fce10-76b3-4b6d-84df-3628aa399617/build/latest/frame/)
