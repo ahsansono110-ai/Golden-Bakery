@@ -78,6 +78,26 @@ I also add the restart button in game over panel disappear and start game panel 
 
 I also add the time in every order on top left corner when order comes the time starts when you clear 1 order time will restart for next order.
 
+## How to Run
+1. First go to the readme file at the bottom section I provide the gameplay link you click on it and play the game and run. If you play on unity Engine then you go there by install the package and import it in the unity version 6000.5.9f1 and test the files.
+2. You run game on Unity Engine by press the play icon on top center there is three small buttons. when you press play icon button on left side.
+3. your game will start.
+
+## How to rebuild
+ 1. Open the unity software version 6000.5.9f1 once you complete all the steps of game that you make then go to file on top left corner go to build profile click on it.
+ 2. when you click a window open you select which plateform you want to build for you select the web
+ 3. Go to the project settings write down the company name and player. 
+ 4. Press on build button
+ 5. Your file directory are open you save your build where you save.
+
+
+ ## Save file Live
+1. Your save file must be live in GiHub repository.
+2. Go to unity project and copy the assets folder and paste it in the GitHub repository.
+3. Once you save the file then go to GitHub Desktop and press on Push Origin your local directory is live now.
+
+
+## Errors
 1. There is no responsiveness in the game this is the error comes.
 2. It is build for WebGL.
 3. Today I make the game some full screen responsive for WebGL.
