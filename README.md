@@ -78,16 +78,6 @@ I also add the restart button in game over panel disappear and start game panel 
 
 I also add the time in every order on top left corner when order comes the time starts when you clear 1 order time will restart for next order.
 
- ## Data and Save file Location
-1. Your save file must be live in GiHub repository.
-2. Go to unity project and copy the assets folder and paste it in the GitHub repository.
-3. Once you save the file then go to GitHub Desktop and press on Push Origin your local directory is live now.
-4. Your game data save in PlayerPrefs inside that same IndexedDB path (/idbfs/<hash>/PlayerPrefs), with a 1 MB limit on WebGL.
-5. You store the data in browser's indexed Database 
-6. Unity project uses an Application.presistantDataPath web build save inside the browser indexedDB under idbfs<hash>.
-7. idbfs<hash>, where <hash> is an MD5 hash generated from the directory URL hosting the web page
-
-
 ## Quality Check list full run test 
 1. First you creat github pages.
 2. Go to the settings 
@@ -99,6 +89,16 @@ I also add the time in every order on top left corner when order comes the time 
 ## Console Error
 1. The Build with Jekyll error come while build the site
 2. You do'nt need jekyll so you can add .nojekyll file in Github repository through local directory or Github directory on browser.
+
+ ## Data and Save file Location
+1. Your save file must be live in GiHub repository.
+2. Go to unity project and copy the assets folder and paste it in the GitHub repository.
+3. Once you save the file then go to GitHub Desktop and press on Push Origin your local directory is live now.
+4. Your game data save in PlayerPrefs inside that same IndexedDB path (/idbfs/<hash>/PlayerPrefs), with a 1 MB limit on WebGL.
+5. You store the data in browser's indexed Database 
+6. Unity project uses an Application.presistantDataPath web build save inside the browser indexedDB under idbfs<hash>.
+7. idbfs<hash>, where <hash> is an MD5 hash generated from the directory URL hosting the web page
+
 
 
 ## How to Run
