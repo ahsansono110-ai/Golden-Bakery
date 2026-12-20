@@ -78,7 +78,7 @@ I also add the restart button in game over panel disappear and start game panel 
 
 I also add the time in every order on top left corner when order comes the time starts when you clear 1 order time will restart for next order.
 
- ## Data and Save file Live
+ ## Data and Save file Location
 1. Your save file must be live in GiHub repository.
 2. Go to unity project and copy the assets folder and paste it in the GitHub repository.
 3. Once you save the file then go to GitHub Desktop and press on Push Origin your local directory is live now.
@@ -89,21 +89,17 @@ I also add the time in every order on top left corner when order comes the time 
 
 
 ## Quality Check list full run test 
-1. Delete existing save files in Application.persistentDataPath (or clear site data in browser DevTools under Application / Storage) before launching.
-2. Print Application.persistentDataPath once at startup and confirm it resolves to idbfs<hash> on Web.
-3. Launch into a fresh game with no save present and confirm default values initialize with zero Console errors.
-4. Trigger your first save event (checkpoint, menu setting, or manual save) and verify the file or IndexedDB entry is created.
-5. Advance through gameplay, change multiple tracked values, and trigger a second save to confirm values update cleanly.
-6. Reload the scene or return to the main menu inside the same session and verify UI and gameplay state reload from saved data.
-7. refresh the browser tab on Web, relaunch from the same URL directory, and verify every saved value matches the pre-exit state
-8. Trigger a New Game / Reset action, save, restart again confirm previous run values.
+1. First you creat github pages.
+2. Go to the settings 
+3. Click on bottom left corner side the section pages. Click on it your pages will create now add a domain like username.github.io press on save your link are live.
+4. Now click Actions and pages build and deployments then re-run jobs for test again.
+5. When you test the build, deploy and report-build-status checks all list or ok.
+6. Your website is now live click on it and check the README file.
 
 ## Console Error
-1. IOException: sharing voilation on path 
-2. IOException: sharing voilation from external path
-3. FileNotFoundException
-4. PlayerPrefsException on Webbuild
-5. NullRefernceException
+1. The Build with Jekyll error come while build the site
+2. You do'nt need jekyll so you can add .nojekyll file in Github repository through local directory or Github directory on browser.
+
 
 ## How to Run
 1. First go to the readme file at the bottom section I provide the gameplay link you click on it and play the game and run. If you play on unity Engine then you go there by install the package and import it in the unity version 6000.5.9f1 and test the files.
