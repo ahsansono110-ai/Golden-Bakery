@@ -91,17 +91,24 @@ I also add the time in every order on top left corner when order comes the time 
  5. Your file directory are open you save your build where you save.
 
 
- ## Save file Live
+ ## Data and Save file Live
 1. Your save file must be live in GiHub repository.
 2. Go to unity project and copy the assets folder and paste it in the GitHub repository.
 3. Once you save the file then go to GitHub Desktop and press on Push Origin your local directory is live now.
+4. Your game data save in PlayerPrefs inside that same IndexedDB path (/idbfs/<hash>/PlayerPrefs), with a 1 MB limit on WebGL.
+5. You store the data in browser's indexed Database 
 
 
-## Errors
-1. There is no responsiveness in the game this is the error comes.
-2. It is build for WebGL.
-3. Today I make the game some full screen responsive for WebGL.
-4. You can play on any web similar to unity play.
+## Quality Check list full run test 
+1. Golden Crust Bakery version 1.0
+2. Build on unity version 6000.5.9f1 
+3. Once all error are solve then I test the game and check the game is it working good or bad.
+4. Start date on 17/12/2026 and End date is 20/12/2026. Test on unity version 6000.5.9f1
+5. Some errors come while test the game Object reference not set to instances of object.
+6. This error come when we pass the instances from one script to another script we use awake method
+7. If the instance is empty the instance that you give it become else destroy gameobject. 
+8. I solve this error. Some error come through GameObject are not assigned. I also solve this error. 
+
 
 ## Golden Crust Bakery Game
 
