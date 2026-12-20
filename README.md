@@ -78,6 +78,33 @@ I also add the restart button in game over panel disappear and start game panel 
 
 I also add the time in every order on top left corner when order comes the time starts when you clear 1 order time will restart for next order.
 
+ ## Data and Save file Live
+1. Your save file must be live in GiHub repository.
+2. Go to unity project and copy the assets folder and paste it in the GitHub repository.
+3. Once you save the file then go to GitHub Desktop and press on Push Origin your local directory is live now.
+4. Your game data save in PlayerPrefs inside that same IndexedDB path (/idbfs/<hash>/PlayerPrefs), with a 1 MB limit on WebGL.
+5. You store the data in browser's indexed Database 
+6. Unity project uses an Application.presistantDataPath web build save inside the browser indexedDB under idbfs<hash>.
+7. idbfs<hash>, where <hash> is an MD5 hash generated from the directory URL hosting the web page
+
+
+## Quality Check list full run test 
+1. Delete existing save files in Application.persistentDataPath (or clear site data in browser DevTools under Application / Storage) before launching.
+2. Print Application.persistentDataPath once at startup and confirm it resolves to idbfs<hash> on Web.
+3. Launch into a fresh game with no save present and confirm default values initialize with zero Console errors.
+4. Trigger your first save event (checkpoint, menu setting, or manual save) and verify the file or IndexedDB entry is created.
+5. Advance through gameplay, change multiple tracked values, and trigger a second save to confirm values update cleanly.
+6. Reload the scene or return to the main menu inside the same session and verify UI and gameplay state reload from saved data.
+7. refresh the browser tab on Web, relaunch from the same URL directory, and verify every saved value matches the pre-exit state
+8. Trigger a New Game / Reset action, save, restart again confirm previous run values.
+
+## Console Error
+1. IOException: sharing voilation on path 
+2. IOException: sharing voilation from external path
+3. FileNotFoundException
+4. PlayerPrefsException on Webbuild
+5. NullRefernceException
+6. 
 ## How to Run
 1. First go to the readme file at the bottom section I provide the gameplay link you click on it and play the game and run. If you play on unity Engine then you go there by install the package and import it in the unity version 6000.5.9f1 and test the files.
 2. You run game on Unity Engine by press the play icon on top center there is three small buttons. when you press play icon button on left side.
@@ -91,26 +118,9 @@ I also add the time in every order on top left corner when order comes the time 
  5. Your file directory are open you save your build where you save.
 
 
- ## Data and Save file Live
-1. Your save file must be live in GiHub repository.
-2. Go to unity project and copy the assets folder and paste it in the GitHub repository.
-3. Once you save the file then go to GitHub Desktop and press on Push Origin your local directory is live now.
-4. Your game data save in PlayerPrefs inside that same IndexedDB path (/idbfs/<hash>/PlayerPrefs), with a 1 MB limit on WebGL.
-5. You store the data in browser's indexed Database 
 
-
-## Quality Check list full run test 
-1. Golden Crust Bakery version 1.0
-2. Build on unity version 6000.5.9f1 
-3. Once all error are solve then I test the game and check the game is it working good or bad.
-4. Start date on 17/12/2026 and End date is 20/12/2026. Test on unity version 6000.5.9f1
-5. Some errors come while test the game Object reference not set to instances of object.
-6. This error come when we pass the instances from one script to another script we use awake method
-7. If the instance is empty the instance that you give it become else destroy gameobject. 
-8. I solve this error. Some error come through GameObject are not assigned. I also solve this error. 
-9. You review my tasks.
  
- # errors in browser console
+ # error console
 framework.js.br?GoogleAccessId=unity-play-prd-api-sa%40unity-play-web-site-prd.iam.gserviceaccount.com&Expires=1797756012&Signature=lhSMXEwujLeHer05RTe5F8H8wRs8BIx3CfzS6fxR0%2FU3eFV0shR4FAUVB43%2FSdXy%2FbauP9P7T55%2Bf1J1%2FAFcmrUD7hheCctPgVUcI%2FoTn2mMiIX%2BxZPbt%2F9iRqfCC86KoNyhT%2B8qcfZeEf2xt4sfgMWMgm8aAAT5YvI8jJ3ioQoJ5D3TEgjg4Xbn4Si5ld62bbcYkYfjJJIVx6vEsz5I0p26z0P0YfR2X0BCwKzPkr2Lqpa%2BymJ5MxoO62kkJ0021oU2CorsJ8wSRAmFUU59NesD9SFYCN5Jua483FA%2FRUTaTvGX5bWdXLnPjqqL18W6WZgX5CgKJbX%2BYC1iPKFIYQ%3D%3D:2 OPENGL LOG: Creating OpenGL ES 3.0 graphics device ; Context level  <OpenGL ES 3.0> ; Context handle 1
 
 it is just show in browser console for first time then it clear and close the browser console and play the game.
