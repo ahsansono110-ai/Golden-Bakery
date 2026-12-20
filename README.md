@@ -19,10 +19,16 @@ In the Repository there is all Project details of Golden Crust Bakery.
 [Click here to Review my first task](https://play.unity.com/api/v1/games/game/19a0c15a-66bd-4909-8a9a-ab70a47a50c4/build/latest/frame/)
  
  When you click on Link you Redirect to play page of web browser.
- I am using a Unity Version 6000.5.9f1 
+ I am using a Unity Version 6000.5.9f1
 
-# Assets
-[Click here to see assets](Assets/)
+
+
+
+ **Second Task**
+
+
+
+
 
 Add a start screen with **Play button** when button is press the game will be start.
 
@@ -37,7 +43,7 @@ When your treats are not match with the customer order then the live reduces whe
 
 In lose screen there is your total order text and **You Lose!** text appears if your 3 orders complete then **your total order: 3** appears. if your 4 orders complete then **your total order: 4** appears. if 1 complete then **your total order: 1** appears. I also add a restart button in lose screen.
 
-## Second Task 
+## Second Task for Review 
 
 [Click here to review second task](https://play.unity.com/api/v1/games/game/7e76d206-8dc7-4230-af40-01f16485a954/build/latest/frame)
 
