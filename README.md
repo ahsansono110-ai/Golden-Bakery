@@ -25,39 +25,24 @@ In the Repository there is all Project details of Golden Crust Bakery.
 
 # Second Task
 
-
 Add a start screen with **Play button** when button is press the game will be start.
 
 Now I add the Timer in top left corner and at the bottom side of time text I add the 3 lives when i give the wrong order then live is substract by 1 and when the five order complete the Win Screen Active. 
 
 In win screen your total orders and **You Win!** text are shown and restart button when you click on restart button your game will be restart.
 
-
 When your treats are not match with the customer order then the live reduces when Live is equals to 0 the lose screen appears. 
-
-
 
 In lose screen there is your total order text and **You Lose!** text appears if your 3 orders complete then **your total order: 3** appears. if your 4 orders complete then **your total order: 4** appears. if 1 complete then **your total order: 1** appears. I also add a restart button in lose screen.
 
 ## Second Task for Review 
-
 ### [Click here to review second task](https://play.unity.com/api/v1/games/game/7e76d206-8dc7-4230-af40-01f16485a954/build/latest/frame)
-
-## Assets
-
-### [Review the assets](https://github.com/ahsansono110-ai/Golden-Bakery/tree/main/Assets)
 
 Click on this link if this link does not work properly then you install my package of second task you install and import in unity version 6000.5.9f1.
 
-
-
 ## Golden Crust Bakery Gameplay video
-
-
  Click here to play the video of Gameplay
 ### [ Play Video ](https://github.com/ahsansono110-ai/Golden-Bakery/issues/1)
-
-
 
 ## Working of Golden Crust Bakery
 
@@ -72,25 +57,16 @@ If you clear the 5 orders then your total order text and win screen are active a
 If your treats are not match with the customer order your lives reduces by 1 and when the lives become zero the game over panel with lose Text with your total order appears or active.
 I also add the restart button in game over panel disappear and start game panel appears with play button when you press on button the game will be start.
 
-
 I also add the time in every order on top left corner when order comes the time starts when you clear 1 order time will restart for next order.
 
-## Quality Check list full run test 
-1. First you creat github pages.
-2. Go to the settings 
-3. Click on bottom left corner side the section pages. Click on it your pages will create now add a domain like username.github.io press on save your link are live.
-4. Now click Actions and pages build and deployments then re-run jobs for test again.
-5. When you test the build, deploy and report-build-status checks all list or ok.
-6. Your website is now live click on it and check the README file.
 
 
-
-Click on this link to check the status of Quality check list.
-[https://github.com/ahsansono110-ai/Golden-Bakery/issues/2](https://github.com/ahsansono110-ai/Golden-Bakery/issues/2)
 
 ## Console Error
 1. The Build with Jekyll error come while build the site
 2. You do'nt need jekyll so you can add .nojekyll file in Github repository through local directory or Github directory on browser.
+
+
 
 ## Data and Save file Location
 1. Your save file must be live in GiHub repository.
@@ -108,13 +84,14 @@ Click on this link to check the status of Quality check list.
 2. You run game on Unity Engine by press the play icon on top center there is three small buttons. when you press play icon button on left side.
 3. your game will start.
 
+
+
 ## How to rebuild
  1. Open the unity software version 6000.5.9f1 once you complete all the steps of game that you make then go to file on top left corner go to build profile click on it.
  2. when you click a window open you select which plateform you want to build for you select the web
  3. Go to the project settings write down the company name and player. 
  4. Press on build button
  5. Your file directory are open you save your build where you save.
-
 
 
  
@@ -125,6 +102,24 @@ it is just show in browser console for first time then it clear and close the br
 
 Click on link on top right under the about section a link is provide click on it you go to the other README page.
 
-## Golden Crust Bakery Game
 
+
+
+## Quality Check list full run test 
+1. First you creat github pages.
+2. Go to the settings 
+3. Click on bottom left corner side the section pages. Click on it your pages will create now add a domain like username.github.io press on save your link are live.
+4. Now click Actions and pages build and deployments then re-run jobs for test again.
+5. When you test the build, deploy and report-build-status checks all list or ok.
+6. Your website is now live click on it and check the README file.
+
+
+Click on this link to check the status of Quality check list.
+[https://github.com/ahsansono110-ai/Golden-Bakery/issues/2](https://github.com/ahsansono110-ai/Golden-Bakery/issues/2)
+
+## Assets
+### [Review the assets](https://github.com/ahsansono110-ai/Golden-Bakery/tree/main/Assets)
+
+
+## Golden Crust Bakery Game
 ### ▶ [ Play Golden Crust Bakery Game](https://play.unity.com/api/v1/games/game/9c9fce10-76b3-4b6d-84df-3628aa399617/build/latest/frame/)
