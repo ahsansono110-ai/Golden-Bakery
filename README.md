@@ -82,6 +82,8 @@ I also add the time in every order on top left corner when order comes the time 
 4. Now click Actions and pages build and deployments then re-run jobs for test again.
 5. When you test the build, deploy and report-build-status checks all list or ok.
 6. Your website is now live click on it and check the README file.
+Click on this link to check the status of Quality check list.
+[https://github.com/ahsansono110-ai/Golden-Bakery/issues/2](https://github.com/ahsansono110-ai/Golden-Bakery/issues/2)
 
 ## Console Error
 1. The Build with Jekyll error come while build the site
