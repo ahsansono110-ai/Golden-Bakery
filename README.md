@@ -42,7 +42,7 @@ Click on this link if this link does not work properly then you install my packa
 
 ## Golden Crust Bakery Gameplay video
  Click here to play the video of Gameplay
-### [ Play Video ](https://github.com/ahsansono110-ai/Golden-Bakery/issues/1)
+### [ Watch Video ](https://github.com/ahsansono110-ai/Golden-Bakery/issues/1)
 
 ## Working of Golden Crust Bakery
 
@@ -115,11 +115,11 @@ Click on link on top right under the about section a link is provide click on it
 
 
 Click on this link to check the status of Quality check list.
+
 [https://github.com/ahsansono110-ai/Golden-Bakery/issues/2](https://github.com/ahsansono110-ai/Golden-Bakery/issues/2)
 
 ## Assets
 ### [Review the assets](https://github.com/ahsansono110-ai/Golden-Bakery/tree/main/Assets)
-
 
 ## Golden Crust Bakery Game
 ### ▶ [ Play Golden Crust Bakery Game](https://play.unity.com/api/v1/games/game/9c9fce10-76b3-4b6d-84df-3628aa399617/build/latest/frame/)
