@@ -92,7 +92,7 @@ Click on this link to check the status of Quality check list.
 1. The Build with Jekyll error come while build the site
 2. You do'nt need jekyll so you can add .nojekyll file in Github repository through local directory or Github directory on browser.
 
- ## Data and Save file Location
+## Data and Save file Location
 1. Your save file must be live in GiHub repository.
 2. Go to unity project and copy the assets folder and paste it in the GitHub repository.
 3. Once you save the file then go to GitHub Desktop and press on Push Origin your local directory is live now.
