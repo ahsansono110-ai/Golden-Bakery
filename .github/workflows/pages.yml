@@ -21,7 +21,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Stage WebGL folder
         run: |
-          INDEX_PATH=$(find . -maxdepth 4 -name "index.html" -not -path "./.git/*" | head -n 1)
+          INDEX_PATH=$(find . -maxdepth 4 -name "index.html" -not -path "./.git/*" -not -path "./_site/*" | head -n 1)
           if [ -z "$INDEX_PATH" ]; then
             echo "Could not find index.html. Top-level files:"
             ls -la
@@ -29,9 +29,12 @@ jobs:
           fi
           GAME_DIR=$(dirname "$INDEX_PATH")
           echo "Found WebGL build in: $GAME_DIR"
-          mkdir -p _site
-          cp -r "$GAME_DIR"/. _site/
-          touch _site/.nojekyll
+          rm -rf /tmp/_site _site
+          mkdir -p /tmp/_site
+          cp -r "$GAME_DIR"/. /tmp/_site/
+          rm -rf /tmp/_site/.git /tmp/_site/.github
+          touch /tmp/_site/.nojekyll
+          mv /tmp/_site _site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: "_site"
