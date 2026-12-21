@@ -23,17 +23,47 @@ jobs:
         run: |
           INDEX_PATH=$(find . -maxdepth 4 -name "index.html" -not -path "./.git/*" -not -path "./_site/*" | head -n 1)
           if [ -z "$INDEX_PATH" ]; then
-            echo "Could not find index.html. Top-level files:"
+            echo "ERROR: No index.html found"
             ls -la
             exit 1
           fi
           GAME_DIR=$(dirname "$INDEX_PATH")
-          echo "Found WebGL build in: $GAME_DIR"
           rm -rf /tmp/_site _site
           mkdir -p /tmp/_site
           cp -r "$GAME_DIR"/. /tmp/_site/
           rm -rf /tmp/_site/.git /tmp/_site/.github
           touch /tmp/_site/.nojekyll
+
+          echo "=== Files inside _site ==="
+          ls -la /tmp/_site
+
+          if [ ! -d /tmp/_site/Build ]; then
+            FOUND_BUILD=$(find . -maxdepth 4 -type d -name "Build" -not -path "./.git/*" | head -n 1)
+            if [ -n "$FOUND_BUILD" ]; then
+              echo "Copying Build folder from $FOUND_BUILD"
+              cp -r "$FOUND_BUILD" /tmp/_site/Build
+            else
+              echo "ERROR: No Build folder exists anywhere in the repo!"
+              exit 1
+            fi
+          fi
+
+          echo "=== Files inside _site/Build (before rename) ==="
+          ls -la /tmp/_site/Build
+
+          for f in /tmp/_site/Build/*; do
+            base=$(basename "$f")
+            clean=$(echo "$base" | tr ' ' '_')
+            if [ "$base" != "$clean" ]; then
+              mv "$f" "/tmp/_site/Build/$clean"
+            fi
+          done
+
+          sed -i 's/Golden Crust Bakery/Golden_Crust_Bakery/g; s/Golden%20Crust%20Bakery/Golden_Crust_Bakery/g' /tmp/_site/index.html
+
+          echo "=== Files inside _site/Build (after rename) ==="
+          ls -la /tmp/_site/Build
+
           mv /tmp/_site _site
       - uses: actions/upload-pages-artifact@v3
         with:
